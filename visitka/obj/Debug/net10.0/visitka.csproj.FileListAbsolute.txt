@@ -1,0 +1,15 @@
+C:\Users\Данила\Documents\algo-prog-course\visitka\bin\Debug\net10.0\visitka.exe
+C:\Users\Данила\Documents\algo-prog-course\visitka\bin\Debug\net10.0\visitka.deps.json
+C:\Users\Данила\Documents\algo-prog-course\visitka\bin\Debug\net10.0\visitka.runtimeconfig.json
+C:\Users\Данила\Documents\algo-prog-course\visitka\bin\Debug\net10.0\visitka.dll
+C:\Users\Данила\Documents\algo-prog-course\visitka\bin\Debug\net10.0\visitka.pdb
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.AssemblyInfoInputs.cache
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.AssemblyInfo.cs
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.csproj.CoreCompileInputs.cache
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.sourcelink.json
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.dll
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\refint\visitka.dll
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.pdb
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\visitka.genruntimeconfig.cache
+C:\Users\Данила\Documents\algo-prog-course\visitka\obj\Debug\net10.0\ref\visitka.dll

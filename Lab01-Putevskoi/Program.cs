@@ -117,3 +117,19 @@ Console.WriteLine($"Стипендия в месяц: {scholarship}");
 Console.WriteLine($"Расходы в месяц: {monthlyExpenses}");
 Console.WriteLine($"Остаток в конце месяца: {monthBalance}");
 Console.WriteLine($"Остаток в конце всего семестра: {semesterBalance}");
+
+
+
+Console.WriteLine();
+Console.WriteLine("Задание 3. Найди и исправь ошибку ★★★ ");
+int totalMinutes = 500;
+int minutesPerLesson = 45;
+
+int lessons = totalMinutes / minutesPerLesson;
+int minutes = totalMinutes % minutesPerLesson;
+
+Console.WriteLine($"Всего минут: {totalMinutes}");
+Console.WriteLine($"Минут на занятие: {minutesPerLesson}");
+Console.WriteLine($"Полных занятий: {lessons}");
+Console.WriteLine($"Остаток минут: {minutes}");
+Console.WriteLine($"{totalMinutes} минут = {lessons} полных занятий + {minutes} минут");

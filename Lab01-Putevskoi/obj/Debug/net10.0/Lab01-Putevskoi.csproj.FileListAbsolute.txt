@@ -1,0 +1,15 @@
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\bin\Debug\net10.0\Lab01-Putevskoi.exe
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\bin\Debug\net10.0\Lab01-Putevskoi.deps.json
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\bin\Debug\net10.0\Lab01-Putevskoi.runtimeconfig.json
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\bin\Debug\net10.0\Lab01-Putevskoi.dll
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\bin\Debug\net10.0\Lab01-Putevskoi.pdb
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.AssemblyInfoInputs.cache
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.AssemblyInfo.cs
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.csproj.CoreCompileInputs.cache
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.sourcelink.json
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.dll
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\refint\Lab01-Putevskoi.dll
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.pdb
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\Lab01-Putevskoi.genruntimeconfig.cache
+C:\Users\Данила\Documents\algo-prog-course\Lab01-Putevskoi\obj\Debug\net10.0\ref\Lab01-Putevskoi.dll

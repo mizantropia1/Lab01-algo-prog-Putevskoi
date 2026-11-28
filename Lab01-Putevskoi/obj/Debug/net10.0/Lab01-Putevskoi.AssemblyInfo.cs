@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab01-Putevskoi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2ec94aecec24199e932a3f566b04a799b7a859b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57073d64daf23dff4bf62618235ab341ad13f519")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab01-Putevskoi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab01-Putevskoi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

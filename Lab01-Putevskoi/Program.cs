@@ -101,3 +101,19 @@ double priceWithVat = productPrice * (1 + VatRate);
 
 Console.WriteLine($"Учебное заведение: {CollegeName}");
 Console.WriteLine($"Цена без НДС: {productPrice}, с НДС ({VatRate:P0}):{priceWithVat}");
+
+
+
+Console.WriteLine();
+Console.WriteLine("Финансовый мини-расчёт");
+int scholarship = 810;
+int monthlyExpenses = 4000;
+int monthBalance = scholarship - monthlyExpenses;
+
+const int MonthsInSemester = 4;
+int semesterBalance = monthBalance * MonthsInSemester;
+
+Console.WriteLine($"Стипендия в месяц: {scholarship}");
+Console.WriteLine($"Расходы в месяц: {monthlyExpenses}");
+Console.WriteLine($"Остаток в конце месяца: {monthBalance}");
+Console.WriteLine($"Остаток в конце всего семестра: {semesterBalance}");
